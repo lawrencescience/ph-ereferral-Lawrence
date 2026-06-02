@@ -1,7 +1,7 @@
 Profile: ERefEncounter
 Parent: PHCoreEncounter
 Id: ereferral-encounter
-Title: "ERefEncounter"
+Title: "eRefEncounter"
 Description: "Encounter profile for the Philippine eReferral system. Extends PHCoreEncounter to capture the clinical encounter context associated with a referral, including encounter status, classification, participants, and clinical information relevant to the referral workflow."
 
 * ^status = #draft
